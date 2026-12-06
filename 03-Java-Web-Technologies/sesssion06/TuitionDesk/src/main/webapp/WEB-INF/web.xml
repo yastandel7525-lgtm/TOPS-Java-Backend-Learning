@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <!-- Fee Information Servlet -->
+    <servlet>
+        <servlet-name>FeeInfo</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.FeeInfoServlet</servlet-class>
+        <init-param>
+            <param-name>batchName</param-name>
+            <param-value>Class 10 Maths</param-value>
+        </init-param>
+        <init-param>
+            <param-name>batchTiming</param-name>
+            <param-value>8 to 8 pm</param-value>
+        </init-param>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>FeeInfo</servlet-name>
+        <url-pattern>/fees</url-pattern>
+    </servlet-mapping>
+
+    <!-- Context Parameters -->
+    <context-param>
+        <param-name>instituteName</param-name>
+        <param-value>Sunshine Tuition Classes</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>monthlyFee</param-name>
+        <param-value>2500</param-value>
+    </context-param>
+
+    <!-- Receipt Servlet -->
+    <servlet>
+        <servlet-name>Receipt</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.ReceiptServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Receipt</servlet-name>
+        <url-pattern>/receipt</url-pattern>
+    </servlet-mapping>
+
+    <!-- Pay Fee Servlet -->
+    <servlet>
+        <servlet-name>PayFee</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.PayFeeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>PayFee</servlet-name>
+        <url-pattern>/pay</url-pattern>
+    </servlet-mapping>
+
+    <!-- Payment Error Servlet -->
+    <servlet>
+        <servlet-name>PaymentError</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.PaymentErrorServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>PaymentError</servlet-name>
+        <url-pattern>/payment-error</url-pattern>
+    </servlet-mapping>
+
+    <!-- Student Lookup Servlet -->
+    <servlet>
+        <servlet-name>StudentLookup</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.StudentLookupServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>StudentLookup</servlet-name>
+        <url-pattern>/student</url-pattern>
+    </servlet-mapping>
+
+    <!-- Login Servlet -->
+    <servlet>
+        <servlet-name>Login</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Login</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- Dashboard Servlet -->
+    <servlet>
+        <servlet-name>Dashboard</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.DashboardServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Dashboard</servlet-name>
+        <url-pattern>/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <!-- Login Page Servlet -->
+    <servlet>
+        <servlet-name>LoginPage</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.LoginPageServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginPage</servlet-name>
+        <url-pattern>/login-page</url-pattern>
+    </servlet-mapping>
+
+    <!-- Add Month Servlet -->
+    <servlet>
+        <servlet-name>AddMonth</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.AddMonthServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddMonth</servlet-name>
+        <url-pattern>/add-month</url-pattern>
+    </servlet-mapping>
+
+    <!-- Basket Servlet -->
+    <servlet>
+        <servlet-name>Basket</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.BasketServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Basket</servlet-name>
+        <url-pattern>/basket</url-pattern>
+    </servlet-mapping>
+
+    <!-- Logout Servlet -->
+    <servlet>
+        <servlet-name>Logout</servlet-name>
+        <servlet-class>com.tuitiondesk.servlet.LogoutServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Logout</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <!-- Welcome File -->
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+</web-app>
