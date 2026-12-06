@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <!-- Library Information Servlet -->
+    <servlet>
+        <servlet-name>LibraryInformation</servlet-name>
+        <servlet-class>com.librarydesk.servlet.LibraryInfoServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LibraryInformation</servlet-name>
+        <url-pattern>/info</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Notice Board Servlet -->
+    <servlet>
+        <servlet-name>LibraryNotices</servlet-name>
+        <servlet-class>com.librarydesk.servlet.NoticeBoardServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LibraryNotices</servlet-name>
+        <url-pattern>/notices</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Book Search Servlet -->
+    <servlet>
+        <servlet-name>BookSearch</servlet-name>
+        <servlet-class>com.librarydesk.servlet.BookSearchServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>BookSearch</servlet-name>
+        <url-pattern>/search</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Issue Request Servlet -->
+    <servlet>
+        <servlet-name>IssueRequest</servlet-name>
+        <servlet-class>com.librarydesk.servlet.IssueRequestServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>IssueRequest</servlet-name>
+        <url-pattern>/issue</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Welcome Page -->
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+    <!-- Fine Calculator Servlet -->
+<servlet>
+    <servlet-name>FineCalculator</servlet-name>
+    <servlet-class>com.librarydesk.servlet.FineServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>FineCalculator</servlet-name>
+    <url-pattern>/fine</url-pattern>
+</servlet-mapping>
+
+</web-app>

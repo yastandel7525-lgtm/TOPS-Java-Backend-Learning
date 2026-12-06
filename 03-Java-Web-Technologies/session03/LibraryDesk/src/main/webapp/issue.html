@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Issue Book</title>
+</head>
+<body>
+
+    <h1>Library Book Issue Form</h1>
+
+    <form action="issue" method="post">
+
+        <label>Member Name:</label>
+        <input type="text" name="memberName" required>
+        <br><br>
+
+        <label>Book ID:</label>
+        <select name="bookId">
+            <option value="B101">B101</option>
+            <option value="B102">B102</option>
+            <option value="B103">B103</option>
+            <option value="B104">B104</option>
+        </select>
+        <br><br>
+
+        <label>Number of Days:</label>
+        <input type="number" name="days" required>
+        <br><br>
+
+        <input type="submit" value="Issue Book">
+
+    </form>
+
+</body>
+</html>
