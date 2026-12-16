@@ -14,16 +14,17 @@ CREATE TABLE members (
     status VARCHAR(10) DEFAULT 'ACTIVE'
 );
 
-INSERT INTO members (full_name, city, plan, monthly_fee) VALUES
-('Rahul Patel', 'Surat', 'MONTHLY', 1000),
-('Amit Shah', 'Valsad', 'QUARTERLY', 1500),
-('Priya Sharma', 'Mumbai', 'ANNUAL', 2500),
-('Neha Patel', 'Ahmedabad', 'MONTHLY', 800),
-('Jay Shah', 'Vadodara', 'QUARTERLY', 1800),
-('Ravi Kumar', 'Delhi', 'ANNUAL', 2200),
-('Pooja Desai', 'Surat', 'MONTHLY', 1200),
-('Karan Mehta', 'Mumbai', 'QUARTERLY', 2000),
-('Riya Joshi', 'Valsad', 'ANNUAL', 2400),
-('Amit Kumar', 'Ahmedabad', 'MONTHLY', 900);
+INSERT INTO members (full_name, city, plan, monthly_fee, status)
+VALUES
+('Rahul Patel', 'Surat', 'MONTHLY', 1000.00, 'ACTIVE'),
+('Amit Shah', 'Valsad', 'QUARTERLY', 1500.00, 'ACTIVE'),
+('Priya Sharma', 'Mumbai', 'ANNUAL', 2500.00, 'ACTIVE'),
+('Neha Patel', 'Ahmedabad', 'MONTHLY', 800.00, 'ACTIVE'),
+('Karan Mehta', 'Vadodara', 'QUARTERLY', 1800.00, 'ACTIVE'),
+('Pooja Desai', 'Surat', 'ANNUAL', 2200.00, 'ACTIVE'),
+('Rohit Kumar', 'Mumbai', 'MONTHLY', 1200.00, 'ACTIVE'),
+('Anjali Shah', 'Valsad', 'QUARTERLY', 1600.00, 'ACTIVE'),
+('Vikas Patel', 'Ahmedabad', 'ANNUAL', 2500.00, 'ACTIVE'),
+('Sneha Joshi', 'Vadodara', 'MONTHLY', 900.00, 'ACTIVE');
 
 SELECT * FROM members;
