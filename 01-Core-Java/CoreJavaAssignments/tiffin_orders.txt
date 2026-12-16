@@ -1,0 +1,9 @@
+Asha Patel,Veg Thali,26,3640
+Rohan Verma,Deluxe Thali,20,3000
+Neha Shah,Jain Thali,25,3500
+Karan Mehta,Mini Thali,15,1500
+Pooja Nair,Veg Thali,24,3360
+Siddharth Rao,Special Thali,22,4400
+Vikram Joshi,Veg Thali,20,2800
+Vikram Joshi,Veg Thali,20,2800
+Vikram Joshi,Veg Thali,20,2800
